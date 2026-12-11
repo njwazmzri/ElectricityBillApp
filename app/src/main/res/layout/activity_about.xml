@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/about_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <ImageView
+            android:id="@+id/imgStudent"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/ppnjw"
+            android:scaleType="centerCrop"
+            android:contentDescription="Student Photo"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NUR SHUHADAH NAJWA BINTI ZAMZURI"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student ID: 2023250716"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Course: ICT602 - Mobile Technology and Development"
+            android:gravity="center"
+            android:layout_marginTop="4dp" />
+
+        <!-- Clickable GitHub URL -->
+        <TextView
+            android:id="@+id/tvGithubUrl"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="https://github.com/njwazmzri/ElectricityBillApp"
+            android:autoLink="web"
+            android:linksClickable="true"
+            android:textColor="#0277BD"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Detailed How to Use Instructions -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="How to Use This Application:"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Select the billing month (January - December) from the dropdown list.\n2. Enter the total electricity units used in kWh (between 1 and 1000).\n3. Slide the rebate bar to select your rebate percentage (0% to 5%).\n4. Tap 'Calculate &amp; Save' to view Total Charges and Final Cost immediately and store the record offline.\n5. Tap 'View Saved Bills' to see all saved months and tap any item to view full details, edit, or delete it."
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="© 2026 Nur Shuhadah Najwa Binti Zamzuri. All Rights Reserved."
+            android:textSize="12sp"
+            android:textColor="#777777" />
+
+    </LinearLayout>
+</ScrollView>
