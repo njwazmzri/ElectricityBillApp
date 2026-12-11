@@ -36,11 +36,10 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Course: ICT602 - Mobile Technology and Development"
+            android:text="Course: ICT602 - MOBILE TECHNOLOGY AND EVELOPMENT"
             android:gravity="center"
             android:layout_marginTop="4dp" />
 
-        <!-- Clickable GitHub URL -->
         <TextView
             android:id="@+id/tvGithubUrl"
             android:layout_width="wrap_content"
@@ -52,7 +51,6 @@
             android:layout_marginTop="12dp"
             android:layout_marginBottom="16dp" />
 
-        <!-- Detailed How to Use Instructions -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -64,7 +62,11 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="1. Select the billing month (January - December) from the dropdown list.\n2. Enter the total electricity units used in kWh (between 1 and 1000).\n3. Slide the rebate bar to select your rebate percentage (0% to 5%).\n4. Tap 'Calculate &amp; Save' to view Total Charges and Final Cost immediately and store the record offline.\n5. Tap 'View Saved Bills' to see all saved months and tap any item to view full details, edit, or delete it."
+            android:text="1. Select the billing month (January - December) from the dropdown list.
+            \n2. Enter the total electricity units used in kWh (between 1 and 1000).
+            \n3. Slide the rebate bar to select your rebate percentage (0% to 5%).
+            \n4. Tap 'Calculate &amp; Save' to view Total Charges and Final Cost immediately and store the record offline.
+            \n5. Tap 'View Saved Bills' to see all saved months and tap any item to view full details, edit, or delete it."
             android:lineSpacingExtra="4dp"
             android:layout_marginBottom="20dp" />
 

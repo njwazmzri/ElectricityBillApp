@@ -41,7 +41,7 @@ public class SavedListActivity extends AppCompatActivity {
     @Override
     protected void onResume() {
         super.onResume();
-        loadBills(); // Refresh list after edit or delete
+        loadBills();
     }
 
     private void loadBills() {
@@ -58,7 +58,6 @@ public class SavedListActivity extends AppCompatActivity {
                 double finalCost = cursor.getDouble(cursor.getColumnIndexOrThrow(DatabaseHelper.COL_FINAL));
 
                 idList.add(id);
-                // Display Month and Final Cost ONLY as required
                 displayList.add(String.format(Locale.US, "%s  —  RM %.2f", month, finalCost));
             }
         }
