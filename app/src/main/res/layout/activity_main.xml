@@ -16,7 +16,7 @@
             android:layout_height="wrap_content"
             android:background="#E0F2F1"
             android:padding="12dp"
-            android:text="Instructions: Select a month, enter electricity usage (1 - 1000 kWh), adjust the rebate slider (0% - 5%), and tap Calculate &amp; Save."
+            android:text="Instructions: Select a month, enter electricity usage (1 - 1000 kWh), adjust the rebate slider (0% - 5%) and tap Calculate &amp; Save."
             android:textColor="#004D40"
             android:textSize="13sp"
             android:layout_marginBottom="16dp" />
